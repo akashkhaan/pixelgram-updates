@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "versionCode": 516,
+  "versionName": "1.4.416",
+  "commit": "b4bb2d32f4f8c38f02b7b5b67614c47ec15652fb",
+  "date": "2026-12-04T01:24:07.839Z",
+  "apkUrl": "https://raw.githubusercontent.com/akashkhaan/pixelgram-updates/main/apk/ar-pixelgram-516.apk",
+  "apkSize": 35548891,
+  "sha256": "866dd0e4c17e7ff2f4a8a443f135dd719ec6e0e0fbf032d38b1d7537ac5c10d6",
+  "notes": [
+    "Mic 500ms me recover, Gemini jawab turant"
+  ],
+  "history": [
+    {
+      "versionCode": 516,
+      "versionName": "1.4.416",
+      "commit": "b4bb2d32f4f8c38f02b7b5b67614c47ec15652fb",
+      "date": "2026-12-04T01:24:07.839Z",
+      "notes": [
+        "Mic 500ms me recover, Gemini jawab turant"
+      ]
+    },
+    {
+      "versionCode": 515,
+      "versionName": "1.4.415",
+      "commit": "c3ef18221bc1c2ce984f3df94328d7a6cfbd7fe7",
+      "date": "2026-12-03T15:37:13.736Z",
+      "notes": [
+        "Orb khulta hai par bolta nahi — mic wapas milta hai, jawab bhi fast"
+      ]
+    },
+    {
+      "versionCode": 514,
+      "versionName": "1.4.414",
+      "commit": "2d28408caab9cc82ea5dfbcd103aa13420f9fc26",
+      "date": "2026-12-03T15:02:51.658Z",
+      "notes": [
+        "Pixelgram AI: wait for the final spoken words so it always replies"
+      ]
+    },
+    {
+      "versionCode": 513,
+      "versionName": "1.4.413",
+      "commit": "1c300bd0bf0c8d50455642f7edb46413b9929865",
+      "date": "2026-12-03T02:26:43.586Z",
+      "notes": [
+        "Pixelgram AI: answer right after speaking, keep screen awake while open"
+      ]
+    },
+    {
+      "versionCode": 512,
+      "versionName": "1.4.412",
+      "commit": "5ec77593eedacea8d784dbd1d3b169f015a616f2",
+      "date": "2026-12-03T01:55:15.418Z",
+      "notes": [
+        "Pixelgram AI: answer any question online with tappable website links"
+      ]
+    },
+    {
+      "versionCode": 511,
+      "versionName": "1.4.411",
+      "commit": "3f2befa7170519dccf410766b971d61731877b1d",
+      "date": "2026-12-03T01:52:07.073Z",
+      "notes": [
+        "Pixelgram AI: show owner social links and requested photos"
+      ]
+    },
+    {
+      "versionCode": 510,
+      "versionName": "1.4.410",
+      "commit": "923bd301cbfad627cbb816aed74687ff134925d8",
+      "date": "2026-12-03T01:36:38.562Z",
+      "notes": [
+        "Replace old AI sheet with supplied Siri-style HTML design"
+      ]
+    },
+    {
+      "versionCode": 509,
+      "versionName": "1.4.409",
+      "commit": "ea5c5802bc79fdeb001b3b1610ba98f19d269156",
+      "date": "2026-12-02T19:08:59.762Z",
+      "notes": [
+        "Keep Pixelgram AI listening through silence without hearing its own speech"
+      ]
+    },
+    {
+      "versionCode": 508,
+      "versionName": "1.4.408",
+      "commit": "d5464b836301e93d044d5d4e48ee1d7e179f8618",
+      "date": "2026-12-02T18:12:05.605Z",
+      "notes": [
+        "Pixelgram AI: mic band jab AI bole, bolna khatam hote hi mic on"
+      ]
+    },
+    {
+      "versionCode": 507,
+      "versionName": "1.4.407",
+      "commit": "843f1c34818025d700814f8f097774c596d3cde9",
+      "date": "2026-12-02T01:07:37.367Z",
+      "notes": [
+        "Pixelgram AI: real Gemini answers via server, interrupt AI while it talks"
+      ]
+    },
+    {
+      "versionCode": 506,
+      "versionName": "1.4.406",
+      "commit": "a79109a8bf47829a32b9f71b7267cc770d77af6d",
+      "date": "2026-12-01T17:53:43.603Z",
+      "notes": [
+        "Pixelgram AI: wait for the spoken question on Android before answering"
+      ]
+    },
+    {
+      "versionCode": 505,
+      "versionName": "1.4.405",
+      "commit": "83c9abf7bfe7e7aed2c0b6b733fff9a47c927621",
+      "date": "2026-12-01T17:45:05.190Z",
+      "notes": [
+        "Pixelgram AI: answer any question without API key (maths + Wikipedia), remove Gemini"
+      ]
+    },
+    {
+      "versionCode": 504,
+      "versionName": "1.4.404",
+      "commit": "def71963f3a52319de3c3e91c9a4077b307ea0d9",
+      "date": "2026-12-01T17:42:14.112Z",
+      "notes": [
+        "Pixelgram AI: answer any question via online AI and show full chat on screen"
+      ]
+    },
+    {
+      "versionCode": 503,
+      "versionName": "1.4.403",
+      "commit": "0c6b631437476e625ad52b93a60f2339a5a52ca7",
+      "date": "2026-12-01T17:15:48.405Z",
+      "notes": [
+        "Pixelgram AI: Hindi offline wake model so spoken \"AI\" (एआई) is recognised; decoy grammar avoids false opens"
+      ]
+    },
+    {
+      "versionCode": 502,
+      "versionName": "1.4.402",
+      "commit": "c43f5ad4599342a6d237ab22a6a0eca1f670a1e9",
+      "date": "2026-12-01T17:00:34.042Z",
+      "notes": [
+        "Pixelgram AI: offline tick-free \"AI\" wake word (Vosk WakeWord plugin); sheet opens from bottom on wake"
+      ]
+    },
+    {
+      "versionCode": 501,
+      "versionName": "1.4.401",
+      "commit": "073c2ec6141464b1d959ab9145229b9df03a58e0",
+      "date": "2026-12-01T16:44:03.323Z",
+      "notes": [
+        "Pixelgram AI: silence the wake listener tick (QuietMic) and pause listening while media plays"
+      ]
+    },
+    {
+      "versionCode": 500,
+      "versionName": "1.4.400",
+      "commit": "09c2aa5339bb3dccbaa0053cc01dbd1d2eb1a462",
+      "date": "2026-12-01T16:36:26.119Z",
+      "notes": [
+        "Pixelgram AI: remove floating button, open instantly on \"AI\" voice wake"
+      ]
+    },
+    {
+      "versionCode": 499,
+      "versionName": "1.4.399",
+      "commit": "d44dd36d22feb19c833fe4843b8569262e10d8b7",
+      "date": "2026-12-01T16:20:48.526Z",
+      "notes": [
+        "Ab sirf 'AI' bolne par assistant khulta hai (hello nahi chahiye)"
+      ]
+    },
+    {
+      "versionCode": 498,
+      "versionName": "1.4.398",
+      "commit": "40c0206ea22f565da85b0fc3e5d0135bd62bff30",
+      "date": "2026-12-01T16:09:42.629Z",
+      "notes": [
+        "Fix repeated tick sound from background assistant"
+      ]
+    },
+    {
+      "versionCode": 497,
+      "versionName": "1.4.397",
+      "commit": "d9d0c83ddcd3d9aacb020ceab42a4441d06b83be",
+      "date": "2026-12-01T15:51:42.619Z",
+      "notes": [
+        "Stories: shared Reels play full screen like Instagram"
+      ]
+    },
+    {
+      "versionCode": 496,
+      "versionName": "1.4.396",
+      "commit": "c3b497c0deaeedc32d59875a9434a2b3b14ebee9",
+      "date": "2026-12-01T15:45:52.933Z",
+      "notes": [
+        "Pixelgram AI: no button, opens with \"Hello Pixelgram\" (Siri style)"
+      ]
+    },
+    {
+      "versionCode": 495,
+      "versionName": "1.4.395",
+      "commit": "ba3e5716a79016e769dc8cceefff12e739818679",
+      "date": "2026-12-01T01:36:41.787Z",
+      "notes": [
+        "In-app auto-update (private repo support + background notification)",
+        "Dashboard card upar, chat header ke peeche se scroll",
+        "Full-screen chats and dashboard, fix group send bar in light mode",
+        "Fix dashboard top bar, full-screen calls, call header position",
+        "Professional dashboard: new design + Apply 10k followers popup",
+        "'More sharing options' ab native share chooser kholta hai, 3 buttons hataye",
+        "Guard undefined seed in chatPalette and support light/dark mode",
+        "Apply new chat design below Notes while preserving call screens"
+      ]
+    }
+  ]
+}
