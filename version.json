@@ -1,0 +1,375 @@
+{
+  "schema": 1,
+  "versionCode": 568,
+  "versionName": "1.4.468",
+  "commit": "ba77e22fb750aed3f1251ee975a954b18cf466ba",
+  "date": "2026-12-12T12:59:06.809Z",
+  "apkUrl": "https://raw.githubusercontent.com/akashkhaan/pixelgram-updates/main/apk/ar-pixelgram-568.apk",
+  "apkSize": 35976260,
+  "sha256": "594cecd70af636fe38e3fc97712ef8635509feffc1df115e85a5785e2455ea0b",
+  "notes": [
+    "Preserve viewer history so Back retraces visited screens"
+  ],
+  "history": [
+    {
+      "versionCode": 568,
+      "versionName": "1.4.468",
+      "commit": "ba77e22fb750aed3f1251ee975a954b18cf466ba",
+      "date": "2026-12-12T12:59:06.809Z",
+      "notes": [
+        "Preserve viewer history so Back retraces visited screens"
+      ]
+    },
+    {
+      "versionCode": 567,
+      "versionName": "1.4.467",
+      "commit": "d0d76bcf74795a7fb533ec2b18527142461202ba",
+      "date": "2026-12-12T01:33:00.750Z",
+      "notes": [
+        "Voice se AI band ('ab ja yaha se', 'chala ja', 'band ho', 'close ho'); photo edit ke liye naye Gemini image models + sahi error message"
+      ]
+    },
+    {
+      "versionCode": 566,
+      "versionName": "1.4.466",
+      "commit": "d07bcc283619c7f1ff496f436e9b5d4c9957630a",
+      "date": "2026-12-11T16:44:29.037Z",
+      "notes": [
+        "AI voice: ChatGPT jaisa — asli awaaz Gemini sunta hai (offline Vosk Hindi galat sunta tha), beech ki saans par baat nahi katti"
+      ]
+    },
+    {
+      "versionCode": 565,
+      "versionName": "1.4.465",
+      "commit": "6111aa4118d605529993b8f057a0e79194bd3dee",
+      "date": "2026-12-11T16:29:06.143Z",
+      "notes": [
+        "AI: har sawaal asli AI samjhe, photo create bina gallery ke (1-100% photo-size box), gallery sirf bolne par, gallery band karne se AI gayab nahi, 'gallery band karo'/'download karo'/'ab jao' voice commands, photo phone gallery me save"
+      ]
+    },
+    {
+      "versionCode": 564,
+      "versionName": "1.4.464",
+      "commit": "9d188bd97d71a986e950ef87dbfe742d5c0ae190",
+      "date": "2026-12-11T16:07:04.328Z",
+      "notes": [
+        "AI photo edit: 'meri photo edit karo' par gallery khulti hai, photo chunte hi edit; bina photo ke nayi edited-look photo banti hai (upload nahi maangta)"
+      ]
+    },
+    {
+      "versionCode": 563,
+      "versionName": "1.4.463",
+      "commit": "1236f07ef580a0b52ff6320677bc906ebcf45f6c",
+      "date": "2026-12-11T15:45:37.679Z",
+      "notes": [
+        "AI: khulte hi greeting, mic pehle se taiyaar (pehli baar me sunta hai), bolna rukte hi ~0.6s me jawab"
+      ]
+    },
+    {
+      "versionCode": 562,
+      "versionName": "1.4.462",
+      "commit": "67507bd964ab8f6678df3d9779c77533285a9c83",
+      "date": "2026-12-11T15:30:23.741Z",
+      "notes": [
+        "AI voice: khula rehne par mic lagatar on (offline engine talk mode) — Google engine ka tick khatam, website unchanged"
+      ]
+    },
+    {
+      "versionCode": 561,
+      "versionName": "1.4.461",
+      "commit": "87093c52781faba7787e1f7f32bfcf341a3839e3",
+      "date": "2026-12-10T17:18:27.723Z",
+      "notes": [
+        "AI mic: tick band — beep wali streams har phone par chup (ring-linked SYSTEM/NOTIFICATION par volume 0 fallback)"
+      ]
+    },
+    {
+      "versionCode": 560,
+      "versionName": "1.4.460",
+      "commit": "3315e4b3c11e04ba1e69dc380864585b73d3d6c5",
+      "date": "2026-12-10T17:05:47.074Z",
+      "notes": [
+        "App update sheet: naya HTML design (slide-up, typing title, progress ring/bar, ripple, swipe-down close, Update ho gaya screen)"
+      ]
+    },
+    {
+      "versionCode": 559,
+      "versionName": "1.4.459",
+      "commit": "bc23df44c29045f925a8b02aef3a376ce2dfd193",
+      "date": "2026-12-10T16:44:29.197Z",
+      "notes": [
+        "Mobile login: color-scheme only light, browser auto-dark ab white screen ko kaala nahi karega"
+      ]
+    },
+    {
+      "versionCode": 558,
+      "versionName": "1.4.458",
+      "commit": "22dc25cdd2e2c466742cdf98af88a92a9e856e11",
+      "date": "2026-12-10T16:33:33.246Z",
+      "notes": [
+        "Mobile login white rakho: phone dark mode / WebView auto-dark band"
+      ]
+    },
+    {
+      "versionCode": 557,
+      "versionName": "1.4.457",
+      "commit": "d92e105c31282096a4ba239abf4b2649751bfb42",
+      "date": "2026-12-10T16:20:11.739Z",
+      "notes": [
+        "Mobile auth: naya HTML design (Sign in / Create account / Reset password, inline errors); desktop unchanged"
+      ]
+    },
+    {
+      "versionCode": 556,
+      "versionName": "1.4.456",
+      "commit": "3eba3f9bf4607e5dc12c1a8f24428291507fcaad",
+      "date": "2026-12-09T18:05:13.705Z",
+      "notes": [
+        "Avatar: photo wali DP par white shine hatayi (People + chat list)"
+      ]
+    },
+    {
+      "versionCode": 555,
+      "versionName": "1.4.455",
+      "commit": "df5fbb96e1cc1a502674894d8cdbd2b5a79ea75d",
+      "date": "2026-12-09T17:27:45.583Z",
+      "notes": [
+        "Online status: sirf app/website khula ho tabhi Active now (stale heartbeat 75s baad offline)"
+      ]
+    },
+    {
+      "versionCode": 554,
+      "versionName": "1.4.454",
+      "commit": "1f47433e8129f630308a8813cc21cbb525031cc0",
+      "date": "2026-12-09T17:05:50.682Z",
+      "notes": [
+        "Profile ab bina loading ke turant khule (pehle dekha data dikhao, peeche se refresh)"
+      ]
+    },
+    {
+      "versionCode": 553,
+      "versionName": "1.4.453",
+      "commit": "e43957c824b04253bd98ded8c4c3faa8e8b8376f",
+      "date": "2026-12-09T16:44:57.523Z",
+      "notes": [
+        "Lockfile me @mediapipe/tasks-vision add (Render deploy fix)"
+      ]
+    },
+    {
+      "versionCode": 552,
+      "versionName": "1.4.452",
+      "commit": "0acd1fa8665e2e398b07913111665dbf49179d68",
+      "date": "2026-12-09T16:33:46.394Z",
+      "notes": [
+        "Mobile auth: replace old design with supplied sign-in HTML; preserve login behavior and desktop"
+      ]
+    },
+    {
+      "versionCode": 551,
+      "versionName": "1.4.451",
+      "commit": "1f4a159560952b6e424508c6bd952270f8458c66",
+      "date": "2026-12-09T16:23:08.578Z",
+      "notes": [
+        "APK AI: silence recognition retry beeps while preserving spoken replies"
+      ]
+    },
+    {
+      "versionCode": 550,
+      "versionName": "1.4.450",
+      "commit": "61c5919b63d53ed952509f2cc8eba36bae9b366e",
+      "date": "2026-12-09T02:24:28.513Z",
+      "notes": [
+        "Chat: message long-press par Delete for you / Delete for everyone (Messenger jaisa unsent)"
+      ]
+    },
+    {
+      "versionCode": 549,
+      "versionName": "1.4.449",
+      "commit": "b1378862c6b07893667b91a1cf5aae418af19da1",
+      "date": "2026-12-09T02:17:41.105Z",
+      "notes": [
+        "Chat video: kaale dabbe ki jagah video ka frame + play button, sending me bhi frame dikhe"
+      ]
+    },
+    {
+      "versionCode": 548,
+      "versionName": "1.4.448",
+      "commit": "e2ac17968e7044c794c9c4b6dd5a65e308437ab1",
+      "date": "2026-12-09T02:09:18.441Z",
+      "notes": [
+        "Chat & group: photo/video turant dikhe, 1-100% sending count + phone notification"
+      ]
+    },
+    {
+      "versionCode": 547,
+      "versionName": "1.4.447",
+      "commit": "169d345098bedc297caf3a082742163366f0a018",
+      "date": "2026-12-09T02:01:44.028Z",
+      "notes": [
+        "Block: blocked person can't open my profile and won't see me in search, People or followers/following until unblock"
+      ]
+    },
+    {
+      "versionCode": 546,
+      "versionName": "1.4.446",
+      "commit": "2a1293fec8b53f0944abc2cf21674d7f42c6c037",
+      "date": "2026-12-09T01:47:56.491Z",
+      "notes": [
+        "AI: real internet IST date/time, live 1-100% photo progress boxes"
+      ]
+    },
+    {
+      "versionCode": 545,
+      "versionName": "1.4.445",
+      "commit": "bf290cdd04d98b2247b60fbfb56357e43c0e681f",
+      "date": "2026-12-09T01:41:45.268Z",
+      "notes": [
+        "Chat: fix View Profile link, Instagram-style bottom Unblock bar, show 'Pixelgram User' only to the blocked person"
+      ]
+    },
+    {
+      "versionCode": 544,
+      "versionName": "1.4.444",
+      "commit": "77ac50dc8dceea4d8ff377b548bb2a3b99c0650d",
+      "date": "2026-12-08T13:59:50.649Z",
+      "notes": [
+        "Chats: long-press a chat for Block user / Delete (delete hides chat only from my list)"
+      ]
+    },
+    {
+      "versionCode": 543,
+      "versionName": "1.4.443",
+      "commit": "24e218a8a2ac2d9aada505227d3a3dea97084f86",
+      "date": "2026-12-08T13:47:03.969Z",
+      "notes": [
+        "Pixelgram AI: remove full-screen glow border, keep only the bottom assistant"
+      ]
+    },
+    {
+      "versionCode": 542,
+      "versionName": "1.4.442",
+      "commit": "8dff74f926de4e17e114dace9d50e8a39edb7d09",
+      "date": "2026-12-08T13:36:18.486Z",
+      "notes": [
+        "Effects: sample photo thumbnails showing each effect, new Portrait Blur / Blur + Glow / Fair Glow / Fair + Blur / DSLR Blur effects with on-device people detection"
+      ]
+    },
+    {
+      "versionCode": 541,
+      "versionName": "1.4.441",
+      "commit": "bfee2614c60b1f3c2f923b3734b8f3cfacfc1260",
+      "date": "2026-12-08T13:21:06.261Z",
+      "notes": [
+        "Camera effects: replace old effects with Instagram-style list (film burn, light leak, glitch, prism, snow, super 8mm, dust, REC, etc), live circular thumbnails rendered with the same effect that gets recorded"
+      ]
+    },
+    {
+      "versionCode": 540,
+      "versionName": "1.4.440",
+      "commit": "e52cf38bff50309d89ca115b465794d200c8ad71",
+      "date": "2026-12-08T13:01:23.686Z",
+      "notes": [
+        "Reel edit: full-screen video preview with top bar floating over it"
+      ]
+    },
+    {
+      "versionCode": 539,
+      "versionName": "1.4.439",
+      "commit": "258c3e8d33991d63800ff4012db83a154194cf01",
+      "date": "2026-12-08T12:50:57.402Z",
+      "notes": [
+        "Reel camera: remove CAMERA loader, preload camera screen from Reels, keep camera warm; phone back goes step by step (details > edit > camera)"
+      ]
+    },
+    {
+      "versionCode": 538,
+      "versionName": "1.4.438",
+      "commit": "1f042550faf6f784823d7b04583030e83c4b5b07",
+      "date": "2026-12-08T12:34:57.070Z",
+      "notes": [
+        "Reel edit: remove music FAB, trim card and bottom song card; tap top song pill to adjust song start + length (Instagram style), tap song photo to change song; fix Infinity duration of recorded videos"
+      ]
+    },
+    {
+      "versionCode": 537,
+      "versionName": "1.4.437",
+      "commit": "616d1cc52f8fd4db06670e38e9d0b9f773cd415d",
+      "date": "2026-12-08T12:16:20.208Z",
+      "notes": [
+        "Camera: in-app animated gallery, instant music sheet, selected song plays while recording, sliding mode switcher, effects sheet animation"
+      ]
+    },
+    {
+      "versionCode": 536,
+      "versionName": "1.4.436",
+      "commit": "d8ca9ad832193622e658f98a51091e26c1083917",
+      "date": "2026-12-08T11:59:45.379Z",
+      "notes": [
+        "Camera redesign: hold-to-record red shutter, slide-up zoom, smooth flip, effects button top-right, music on preview, smooth music sheet"
+      ]
+    },
+    {
+      "versionCode": 535,
+      "versionName": "1.4.435",
+      "commit": "aca1a59596e890f93cba1b7c08334c8d3d7a5148",
+      "date": "2026-12-08T11:23:31.815Z",
+      "notes": [
+        "Music picker top bar: only add status bar height when it overlays"
+      ]
+    },
+    {
+      "versionCode": 534,
+      "versionName": "1.4.434",
+      "commit": "53caac0b24752068b9666eb5fa193ff6bef8b912",
+      "date": "2026-12-08T11:17:12.597Z",
+      "notes": [
+        "Move music picker top bar (search, import, close) slightly down"
+      ]
+    },
+    {
+      "versionCode": 533,
+      "versionName": "1.4.433",
+      "commit": "b03ba7450b886839bb4559097622da8e13c935c4",
+      "date": "2026-12-08T11:09:34.913Z",
+      "notes": [
+        "Move story editor top icons (close, text, music) slightly down"
+      ]
+    },
+    {
+      "versionCode": 532,
+      "versionName": "1.4.432",
+      "commit": "285a7a09c1963a2270446518f2668a4adba69834",
+      "date": "2026-12-08T07:00:19.783Z",
+      "notes": [
+        "Bug fixes aur improvements"
+      ]
+    },
+    {
+      "versionCode": 531,
+      "versionName": "1.4.431",
+      "commit": "a82de6a562e57a01b3fd96302f706b4b1b5cf88e",
+      "date": "2026-12-08T06:56:53.511Z",
+      "notes": [
+        "APK AI: account card, real time aur festival dates"
+      ]
+    },
+    {
+      "versionCode": 530,
+      "versionName": "1.4.430",
+      "commit": "9d28dd393d600b39cb4efe577dd1bc35851da614",
+      "date": "2026-12-08T06:32:12.981Z",
+      "notes": [
+        "APK AI: Gemini se photo banana (jitni photo maango utni, max 10)"
+      ]
+    },
+    {
+      "versionCode": 529,
+      "versionName": "1.4.429",
+      "commit": "35a34feee735f77f82d01c28ebf9563f41cd7ae3",
+      "date": "2026-12-08T03:45:11.738Z",
+      "notes": [
+        "Mobile login/signup: uniform blue and light grey colors only; preserve desktop and layout"
+      ]
+    }
+  ]
+}
