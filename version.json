@@ -1,0 +1,376 @@
+{
+  "schema": 1,
+  "versionCode": 627,
+  "versionName": "1.4.527",
+  "commit": "d9f87e27c436aac192eba42e05be092cfae0ce6f",
+  "date": "2026-12-19T13:34:40.110Z",
+  "apkUrl": "https://raw.githubusercontent.com/akashkhaan/pixelgram-updates/main/apk/ar-pixelgram-627.apk",
+  "apkSize": 36015830,
+  "sha256": "1d09da72f6905fe274722c8435ca4de72d6a72e0fd52dd7f06abaf95c6c9051d",
+  "notes": [
+    "Upload notification cannot be swiped away until upload finishes (reels, videos, posts, stories, chat media)"
+  ],
+  "history": [
+    {
+      "versionCode": 627,
+      "versionName": "1.4.527",
+      "commit": "d9f87e27c436aac192eba42e05be092cfae0ce6f",
+      "date": "2026-12-19T13:34:40.110Z",
+      "notes": [
+        "Upload notification cannot be swiped away until upload finishes (reels, videos, posts, stories, chat media)"
+      ]
+    },
+    {
+      "versionCode": 626,
+      "versionName": "1.4.526",
+      "commit": "26820e1ef5d1ed95ab308bb2d2237d59cc68c9b6",
+      "date": "2026-12-19T11:43:13.675Z",
+      "notes": [
+        "Restore full-screen reels feed"
+      ]
+    },
+    {
+      "versionCode": 625,
+      "versionName": "1.4.525",
+      "commit": "51d33e92321c43101217f80fd4d90fffa10ffa20",
+      "date": "2026-12-19T07:22:13.208Z",
+      "notes": [
+        "Show uploaded reels, posts and stories at original aspect ratio instead of zoom-cropping"
+      ]
+    },
+    {
+      "versionCode": 624,
+      "versionName": "1.4.524",
+      "commit": "564a14d0f191debedb9d210e32ccb5a01c720927",
+      "date": "2026-12-19T07:02:29.272Z",
+      "notes": [
+        "Show selected reel/story/post media at original aspect ratio; remove reel thumbnail section"
+      ]
+    },
+    {
+      "versionCode": 623,
+      "versionName": "1.4.523",
+      "commit": "4a3d99da2bf782d3b62218e22606364cae27b4ed",
+      "date": "2026-12-19T02:24:30.757Z",
+      "notes": [
+        "Bug fixes aur improvements"
+      ]
+    },
+    {
+      "versionCode": 622,
+      "versionName": "1.4.522",
+      "commit": "6bf3bc6e134be5a70fbea3ac0b2de3832d02a55b",
+      "date": "2026-12-19T02:20:00.100Z",
+      "notes": [
+        "Bug fixes aur improvements"
+      ]
+    },
+    {
+      "versionCode": 621,
+      "versionName": "1.4.521",
+      "commit": "00f72ae8d7c2a1eb3ed807c92b0b9fa034f9a7d8",
+      "date": "2026-12-19T02:16:49.164Z",
+      "notes": [
+        "Bug fixes aur improvements"
+      ]
+    },
+    {
+      "versionCode": 620,
+      "versionName": "1.4.520",
+      "commit": "0617565cb2976d509534705219a0e2215e0130f7",
+      "date": "2026-12-19T02:00:49.736Z",
+      "notes": [
+        "Details headers below status bar, notes row higher, draggable mini player"
+      ]
+    },
+    {
+      "versionCode": 619,
+      "versionName": "1.4.519",
+      "commit": "71127a42184215744d1039b7f76905453f1fc198",
+      "date": "2026-12-18T16:55:08.331Z",
+      "notes": [
+        "Story avatar tap opens story; remove Remix; YouTube-style settings gear with video quality"
+      ]
+    },
+    {
+      "versionCode": 618,
+      "versionName": "1.4.518",
+      "commit": "a3a49107927f139e5b960f5f8bd42182cb7cfb14",
+      "date": "2026-12-18T16:34:40.709Z",
+      "notes": [
+        "Reels: story ring only with active story; nav: real unread badge + profile photo; People: story ring"
+      ]
+    },
+    {
+      "versionCode": 617,
+      "versionName": "1.4.517",
+      "commit": "a3c06c53da5b62534ddb08610ad20c420ff06a11",
+      "date": "2026-12-18T08:07:07.713Z",
+      "notes": [
+        "Instant phone notification on upload tap, no hang/white flash"
+      ]
+    },
+    {
+      "versionCode": 616,
+      "versionName": "1.4.516",
+      "commit": "c789d65658a9c6a3420a90323c34f78611cb9970",
+      "date": "2026-12-18T07:04:03.742Z",
+      "notes": [
+        "Video upload: crop/zoom/move thumbnail after picking frame or photo"
+      ]
+    },
+    {
+      "versionCode": 615,
+      "versionName": "1.4.515",
+      "commit": "a0be2b54779544e5eaf24f51c117987af3eb00ea",
+      "date": "2026-12-18T05:21:03.136Z",
+      "notes": [
+        "Video upload: real-size preview, thumbnail editor, review step with edit before share"
+      ]
+    },
+    {
+      "versionCode": 614,
+      "versionName": "1.4.514",
+      "commit": "08eed5e18b42dd9d7ef63a5d4945444516816eb2",
+      "date": "2026-12-18T02:55:23.036Z",
+      "notes": [
+        "Open tapped profile reel instantly, return to Reels tab on back"
+      ]
+    },
+    {
+      "versionCode": 613,
+      "versionName": "1.4.513",
+      "commit": "cf38e2c9265056a124ec07d0f5edef6e2cc4a389",
+      "date": "2026-12-18T02:24:34.360Z",
+      "notes": [
+        "Android video se asli frame ka cover banata hai (kabhi kaala nahi); cover repair action"
+      ]
+    },
+    {
+      "versionCode": 612,
+      "versionName": "1.4.512",
+      "commit": "25746a2994fd1ea1153b01a0469c9a0e4ec1e8a0",
+      "date": "2026-12-17T16:08:13.355Z",
+      "notes": [
+        "YouTube-style Add details screen (16:9 thumbnail edit, title, description page, visibility sheet)"
+      ]
+    },
+    {
+      "versionCode": 611,
+      "versionName": "1.4.511",
+      "commit": "fe3baf1ac7be6dca49e7ae8d401d34fd7e7a7c9c",
+      "date": "2026-12-17T14:14:59.790Z",
+      "notes": [
+        "Profile reels par kaala thumbnail nahi — cover asli frame se, purane kaale cover khud theek"
+      ]
+    },
+    {
+      "versionCode": 610,
+      "versionName": "1.4.510",
+      "commit": "4eb5c662da3c84f8e0f51e8dcf99a566abc8961b",
+      "date": "2026-12-17T13:59:36.632Z",
+      "notes": [
+        "Reels phir se full screen (pehle jaisa object-cover)"
+      ]
+    },
+    {
+      "versionCode": 609,
+      "versionName": "1.4.509",
+      "commit": "358f4ac2b196978a2d8be3e31abd0c32d1518b8f",
+      "date": "2026-12-17T13:53:20.705Z",
+      "notes": [
+        "AI bina bole na khule — reel/video ki awaaz chalte waqt wake word ignore"
+      ]
+    },
+    {
+      "versionCode": 608,
+      "versionName": "1.4.508",
+      "commit": "168827782e76eff58a33d2475304a9ff3c086f05",
+      "date": "2026-12-17T13:43:03.023Z",
+      "notes": [
+        "Show videos, reels and post videos at original size (no zoom/crop)"
+      ]
+    },
+    {
+      "versionCode": 607,
+      "versionName": "1.4.507",
+      "commit": "1eeedece83d5df63bfe56f6b54d2028c37e28f38",
+      "date": "2026-12-17T08:08:40.981Z",
+      "notes": [
+        "Upload notification: live 1-100% count with media thumbnail"
+      ]
+    },
+    {
+      "versionCode": 606,
+      "versionName": "1.4.506",
+      "commit": "f83e2157b275caa59d410f2b795df389886deba0",
+      "date": "2026-12-17T07:54:30.602Z",
+      "notes": [
+        "Auto-interleave + faststart MP4/MOV before upload (lossless) so reels play without stutter"
+      ]
+    },
+    {
+      "versionCode": 605,
+      "versionName": "1.4.505",
+      "commit": "397b54d24d19ed6502495971f3cb2cc5c887fdd5",
+      "date": "2026-12-17T02:54:17.081Z",
+      "notes": [
+        "Upload Complete pop-up with sound again via the old alerts channel"
+      ]
+    },
+    {
+      "versionCode": 604,
+      "versionName": "1.4.504",
+      "commit": "1cd5356fab1c07dcaa6a2725dfbf52cafbfb765b",
+      "date": "2026-12-16T13:48:41.218Z",
+      "notes": [
+        "Upload notification can't be swiped away until done; completion pops up on screen"
+      ]
+    },
+    {
+      "versionCode": 603,
+      "versionName": "1.4.503",
+      "commit": "32a6fa04ac494a7f566a29b4af167ed72cdf4617",
+      "date": "2026-12-16T13:32:01.051Z",
+      "notes": [
+        "Show only one upload notification (keep 'Upload Complete! 🎉 ... successfully share ho gaya! ✅')"
+      ]
+    },
+    {
+      "versionCode": 602,
+      "versionName": "1.4.502",
+      "commit": "ca16f3b272298db6327b08cb20bb8d033a143d25",
+      "date": "2026-12-16T13:18:40.333Z",
+      "notes": [
+        "Send every app version through the Cloudflare media cache to protect B2 daily limits"
+      ]
+    },
+    {
+      "versionCode": 601,
+      "versionName": "1.4.501",
+      "commit": "3897cf83f8756518b09d0b5477ce17260dbf1a50",
+      "date": "2026-12-16T13:02:27.759Z",
+      "notes": [
+        "Video Report popup no longer freezes the screen (shows above video page)"
+      ]
+    },
+    {
+      "versionCode": 600,
+      "versionName": "1.4.500",
+      "commit": "651b76079dac7b43e299fbe1ab7d8e3390a4f0f5",
+      "date": "2026-12-16T12:36:53.441Z",
+      "notes": [
+        "People page scroll, video report reasons like reels/posts"
+      ]
+    },
+    {
+      "versionCode": 599,
+      "versionName": "1.4.499",
+      "commit": "7967d55d0dbcc17343e97133267bbe0f8a092374",
+      "date": "2026-12-16T11:23:38.367Z",
+      "notes": [
+        "Watch page no longer under status bar; faster post feed scroll and instant taps app-wide"
+      ]
+    },
+    {
+      "versionCode": 598,
+      "versionName": "1.4.498",
+      "commit": "fb65a65b0a25bf76e3136759994f7d300553bd66",
+      "date": "2026-12-16T08:04:53.041Z",
+      "notes": [
+        "Videos: YouTube-style drag-to-mini player, list stays mounted behind watch page (no white flash), smoother watch scroll"
+      ]
+    },
+    {
+      "versionCode": 597,
+      "versionName": "1.4.497",
+      "commit": "9a5535d63408eee552bb7daa5ffa385cccf0a87f",
+      "date": "2026-12-16T06:47:25.718Z",
+      "notes": [
+        "Post 3-dot menu (share, interested, report, delete); fast in-app gallery for stories"
+      ]
+    },
+    {
+      "versionCode": 596,
+      "versionName": "1.4.496",
+      "commit": "537043ae26509ee82f0d3d68204353c037ef77b8",
+      "date": "2026-12-16T02:59:26.672Z",
+      "notes": [
+        "Remove leftover setPlayerMuted calls crashing video page"
+      ]
+    },
+    {
+      "versionCode": 595,
+      "versionName": "1.4.495",
+      "commit": "9d034ff725ff900596e98618435a3188ef4b0d69",
+      "date": "2026-12-16T02:48:38.289Z",
+      "notes": [
+        "Revert: restore previous video display in reels, upload previews and posts"
+      ]
+    },
+    {
+      "versionCode": 594,
+      "versionName": "1.4.494",
+      "commit": "d6b8df884c2f14972dd6e4e6ed260c97f032e3b5",
+      "date": "2026-12-15T01:27:35.735Z",
+      "notes": [
+        "Preserve original video framing in reels, upload previews and posts"
+      ]
+    },
+    {
+      "versionCode": 593,
+      "versionName": "1.4.493",
+      "commit": "1c9e8f3e85b591c3944c84045926e99b5929ba26",
+      "date": "2026-12-15T01:19:38.424Z",
+      "notes": [
+        "Videos: remove mute and thumbnail play icon, autoplay next video, auto-hide controls after 2s, progress bar flush under player"
+      ]
+    },
+    {
+      "versionCode": 592,
+      "versionName": "1.4.492",
+      "commit": "a44b486010df6a1c75b8b438c8a7e7be929116a5",
+      "date": "2026-12-14T17:47:31.017Z",
+      "notes": [
+        "Media: load reels/posts/stories/videos/chat via Cloudflare cache (media.pixelgram.cv)"
+      ]
+    },
+    {
+      "versionCode": 591,
+      "versionName": "1.4.491",
+      "commit": "ee6d0630008fb1bf4a985635277253dbcbad65eb",
+      "date": "2026-12-14T14:26:43.027Z",
+      "notes": [
+        "Story video: faststart MP4, loader until playing, preload first videos"
+      ]
+    },
+    {
+      "versionCode": 590,
+      "versionName": "1.4.490",
+      "commit": "b70fcb7331bc1ac3a717e6fe9a77918356610591",
+      "date": "2026-12-14T14:08:09.269Z",
+      "notes": [
+        "Compress story videos to H.264 720p before upload for instant playback"
+      ]
+    },
+    {
+      "versionCode": 589,
+      "versionName": "1.4.489",
+      "commit": "fb89bb3e01cb5302cfa2198587a90a1e28a9535c",
+      "date": "2026-12-14T09:33:54.291Z",
+      "notes": [
+        "Show share profile button after following a user"
+      ]
+    },
+    {
+      "versionCode": 588,
+      "versionName": "1.4.488",
+      "commit": "d31bd48fe3f672b510e96f56c1e0f8912f4408d7",
+      "date": "2026-12-14T09:21:21.862Z",
+      "notes": [
+        "Link previews with photo on Telegram/Instagram: direct JPG og:image + keep server awake",
+        "Smooth new pull-to-refresh for posts, videos, messages, people, profile"
+      ]
+    }
+  ]
+}
