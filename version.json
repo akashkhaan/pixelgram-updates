@@ -1,0 +1,377 @@
+{
+  "schema": 1,
+  "versionCode": 681,
+  "versionName": "1.4.581",
+  "commit": "89d494cb42e6304b2f9233001a9e3cf254845545",
+  "date": "2026-12-25T09:05:46.655Z",
+  "apkUrl": "https://raw.githubusercontent.com/akashkhaan/pixelgram-updates/main/apk/ar-pixelgram-681.apk",
+  "apkSize": 36465458,
+  "sha256": "151c08414fa71dbdc50f9098d20eec0f66150f1be8776f1dd345e7f2c96af532",
+  "notes": [
+    "Music: 320kbps awaz + 200% tej volume, singer ke saare gaane latest upar aur scroll par aur gaane"
+  ],
+  "history": [
+    {
+      "versionCode": 681,
+      "versionName": "1.4.581",
+      "commit": "89d494cb42e6304b2f9233001a9e3cf254845545",
+      "date": "2026-12-25T09:05:46.655Z",
+      "notes": [
+        "Music: 320kbps awaz + 200% tej volume, singer ke saare gaane latest upar aur scroll par aur gaane"
+      ]
+    },
+    {
+      "versionCode": 680,
+      "versionName": "1.4.580",
+      "commit": "9dece21b4a2f82c35885779fa87203f1aa4b2243",
+      "date": "2026-12-25T08:52:08.623Z",
+      "notes": [
+        "Music: 30 second wale preview gaane poori tarah hataye, sirf full gaane; saare full-song source ek saath try"
+      ]
+    },
+    {
+      "versionCode": 679,
+      "versionName": "1.4.579",
+      "commit": "9388cd461458063af441e60b129790f4c2dc0b52",
+      "date": "2026-12-25T08:48:12.464Z",
+      "notes": [
+        "Music: full gaane milne par 30 second wale preview list me na dikhe"
+      ]
+    },
+    {
+      "versionCode": 678,
+      "versionName": "1.4.578",
+      "commit": "5c1f16cf0e4a363bd546119e36980982d40223ec",
+      "date": "2026-12-25T08:44:43.021Z",
+      "notes": [
+        "Revert accidental bun.lock change"
+      ]
+    },
+    {
+      "versionCode": 677,
+      "versionName": "1.4.577",
+      "commit": "f4ba8e3505e5f3ee30a6e3fe4fd7b3a71c311113",
+      "date": "2026-12-25T08:41:44.880Z",
+      "notes": [
+        "Music: gaane load hone tak spinner + retry + cache, har source pe timeout, Render API default; error par dusra gaana auto-play band"
+      ]
+    },
+    {
+      "versionCode": 676,
+      "versionName": "1.4.576",
+      "commit": "c3c713f35cd38b5e2e33761caa38a110391f03fd",
+      "date": "2026-12-25T08:33:17.173Z",
+      "notes": [
+        "Update download: atke to 10s me GitHub release se download (0% pe 40s ruke nahi)"
+      ]
+    },
+    {
+      "versionCode": 675,
+      "versionName": "1.4.575",
+      "commit": "af827e2f6e095f253505b44de9edc18897b4876e",
+      "date": "2026-12-25T08:25:41.944Z",
+      "notes": [
+        "Replace old app icon with new Pixelgram icon (launcher, splash, web, notifications)"
+      ]
+    },
+    {
+      "versionCode": 674,
+      "versionName": "1.4.574",
+      "commit": "065c0674ae42df41637a808e2f95be0759188592",
+      "date": "2026-12-25T08:06:31.666Z",
+      "notes": [
+        "Add privacy policy page"
+      ]
+    },
+    {
+      "versionCode": 673,
+      "versionName": "1.4.573",
+      "commit": "3f2213d7bd7179a25231c3f25df9a272e6517e69",
+      "date": "2026-12-25T04:37:22.323Z",
+      "notes": [
+        "Daman-style lobby + shared Win Go/K3/5D/MotoRace periods, live Aviator, Chicken Road, Dice, Limbo, Plinko, Dragon Tiger, Andar Bahar, Money Coming, Vortex (coins only)"
+      ]
+    },
+    {
+      "versionCode": 672,
+      "versionName": "1.4.572",
+      "commit": "391ef263c028d016c92fc0f2a1152ad1e4426bd2",
+      "date": "2026-12-24T17:46:09.752Z",
+      "notes": [
+        "Coin-only games hub with 5000-coin Blue Tick requests and separate admin review"
+      ]
+    },
+    {
+      "versionCode": 671,
+      "versionName": "1.4.571",
+      "commit": "ff0c3e3c46c0ad9411b814fe224e46145144bb5a",
+      "date": "2026-12-24T16:15:55.943Z",
+      "notes": [
+        "Inbox opens in correct order at once, DM and group chats open directly at latest message"
+      ]
+    },
+    {
+      "versionCode": 670,
+      "versionName": "1.4.570",
+      "commit": "e585c44cbed55aa1cf924c81c70e9a66999cd24d",
+      "date": "2026-12-24T15:53:14.369Z",
+      "notes": [
+        "Call Answer opens straight to call screen, dismissible Pixelgram active notification, inbox order and chat open at latest message"
+      ]
+    },
+    {
+      "versionCode": 669,
+      "versionName": "1.4.569",
+      "commit": "4daaa55ff8ec2a343be069fd05c6a3dca610946e",
+      "date": "2026-12-24T00:43:37.632Z",
+      "notes": [
+        "Calls: fix answer from notification (shared realtime channel), show call screen instantly with name/photo, skip launch logo on call open"
+      ]
+    },
+    {
+      "versionCode": 668,
+      "versionName": "1.4.568",
+      "commit": "33614253e1b53bcebfd54194b255ea7b29b757e2",
+      "date": "2026-12-23T01:07:57.460Z",
+      "notes": [
+        "Launch logo animation sirf app ke pehle launch par, beech ke reload par nahi"
+      ]
+    },
+    {
+      "versionCode": 667,
+      "versionName": "1.4.567",
+      "commit": "13076c017931db5052b10c484d497ac16eab26da",
+      "date": "2026-12-23T00:58:31.165Z",
+      "notes": [
+        "Android: add \"Pixelgram active\" keep-alive service so pushes arrive after app is removed from recents"
+      ]
+    },
+    {
+      "versionCode": 666,
+      "versionName": "1.4.566",
+      "commit": "40d0de862c3da3c72388ad5b4b33262a3d2b4fa7",
+      "date": "2026-12-23T00:42:49.289Z",
+      "notes": [
+        "App band hone par bhi notification ke liye battery/auto-start setup popup"
+      ]
+    },
+    {
+      "versionCode": 665,
+      "versionName": "1.4.565",
+      "commit": "ff2d7bdc6ca642b31e5b3ffc1c99f2528c2b6d0d",
+      "date": "2026-12-23T00:31:03.418Z",
+      "notes": [
+        "App wapas khulne par FCM token dobara save karo"
+      ]
+    },
+    {
+      "versionCode": 664,
+      "versionName": "1.4.564",
+      "commit": "625ae0938ef0e3ba05af13da04d1d747ad97e3f4",
+      "date": "2026-12-23T00:24:17.140Z",
+      "notes": [
+        "Calls Accept/Join ke baad \"Connecting…\" par na atke (answer/offer/join dobara bhejo jab tak connect na ho)"
+      ]
+    },
+    {
+      "versionCode": 663,
+      "versionName": "1.4.563",
+      "commit": "f368dbc0ebc8f4013f2a3cdae4118776a3373b10",
+      "date": "2026-12-22T14:04:18.942Z",
+      "notes": [
+        "Skip launch logo on account switch; add video like/comment notifications"
+      ]
+    },
+    {
+      "versionCode": 662,
+      "versionName": "1.4.562",
+      "commit": "43c351d06e89ca52a505577b36e988d3cc82af54",
+      "date": "2026-12-22T13:47:49.323Z",
+      "notes": [
+        "Remove pink wipe screen when switching accounts"
+      ]
+    },
+    {
+      "versionCode": 661,
+      "versionName": "1.4.561",
+      "commit": "a7fb24ed3725070b5788be1e90a22e718a7fa79f",
+      "date": "2026-12-22T07:55:54.727Z",
+      "notes": [
+        "Stories: landscape/square video and photo no longer zoomed (upload editor + viewer); vertical stays full screen"
+      ]
+    },
+    {
+      "versionCode": 660,
+      "versionName": "1.4.560",
+      "commit": "0e656f0ceeaccaa7c190662499ca31bb863818fa",
+      "date": "2026-12-22T02:33:09.794Z",
+      "notes": [
+        "Calls har network pe connect ho (TURN relay support) + group call notification theek"
+      ]
+    },
+    {
+      "versionCode": 659,
+      "versionName": "1.4.559",
+      "commit": "23a0026d6d2fa4b1e089a9c77bb4950b26b3b8ed",
+      "date": "2026-12-22T02:18:03.260Z",
+      "notes": [
+        "Group call join par fast connect + members ka naam/photo"
+      ]
+    },
+    {
+      "versionCode": 658,
+      "versionName": "1.4.558",
+      "commit": "541d78f2244644b4f65b65f7a94278fcb248c358",
+      "date": "2026-12-22T02:14:45.596Z",
+      "notes": [
+        "Group call join par fast connect + members ka naam/photo",
+        "Call receive par turant connect + caller ka naam/photo turant dikhe"
+      ]
+    },
+    {
+      "versionCode": 657,
+      "versionName": "1.4.557",
+      "commit": "aac370f1b63784294626498be966958eac02ff5d",
+      "date": "2026-12-22T02:04:13.043Z",
+      "notes": [
+        "Note reply bhejna theek; notifications me post/story/reel ki side photo wapas (video post ka frame)"
+      ]
+    },
+    {
+      "versionCode": 656,
+      "versionName": "1.4.556",
+      "commit": "63c5347fa7d6d7ebce4f979a706bc048acfd8b53",
+      "date": "2026-12-21T10:13:00.303Z",
+      "notes": [
+        "Message notifications app band/sleep hone par bhi aaye (FCM notification block)"
+      ]
+    },
+    {
+      "versionCode": 655,
+      "versionName": "1.4.555",
+      "commit": "04ec8879fccb1630eebb26f3b5708f19089ccc45",
+      "date": "2026-12-21T10:07:51.615Z",
+      "notes": [
+        "Group call notification Join se seedha call join ho"
+      ]
+    },
+    {
+      "versionCode": 654,
+      "versionName": "1.4.554",
+      "commit": "233df0d815cf65c07b22fa33db305c521a74e8d3",
+      "date": "2026-12-21T10:04:22.646Z",
+      "notes": [
+        "Group call notification Join se seedha call join ho",
+        "Call notification Answer/green button se call connect ho (background/band app)"
+      ]
+    },
+    {
+      "versionCode": 653,
+      "versionName": "1.4.553",
+      "commit": "3dd7027d62cd7ae5f58bf453c72365ad99c484d1",
+      "date": "2026-12-21T09:37:42.939Z",
+      "notes": [
+        "Purane APK me bhi notification token sahi account pe save ho (DB trigger)"
+      ]
+    },
+    {
+      "versionCode": 652,
+      "versionName": "1.4.552",
+      "commit": "1a5708f5515826e28e4d287aece43ac7ff13ba14",
+      "date": "2026-12-21T09:34:35.001Z",
+      "notes": [
+        "Phone notification token ko logged-in account pe move karo"
+      ]
+    },
+    {
+      "versionCode": 651,
+      "versionName": "1.4.551",
+      "commit": "fb85e943f0678e0efba9605a195eb0e64eea83ca",
+      "date": "2026-12-21T09:11:37.960Z",
+      "notes": [
+        "Bug fixes aur improvements"
+      ]
+    },
+    {
+      "versionCode": 650,
+      "versionName": "1.4.550",
+      "commit": "fb85e943f0678e0efba9605a195eb0e64eea83ca",
+      "date": "2026-12-21T09:09:05.906Z",
+      "notes": [
+        "Naya VAPID public key (browser notifications)"
+      ]
+    },
+    {
+      "versionCode": 649,
+      "versionName": "1.4.549",
+      "commit": "43b2c3fd9d2ae8ed4ce218b8443cca10abcb6001",
+      "date": "2026-12-21T08:30:56.560Z",
+      "notes": [
+        "Group call ka phone notification sahi format me bhejo"
+      ]
+    },
+    {
+      "versionCode": 648,
+      "versionName": "1.4.548",
+      "commit": "d69ee66dca70ba503c807fb51c7c139ffb93c3be",
+      "date": "2026-12-21T08:17:37.495Z",
+      "notes": [
+        "Story play hone par feed post video ki awaaz band"
+      ]
+    },
+    {
+      "versionCode": 647,
+      "versionName": "1.4.547",
+      "commit": "ec25756f89db171834eea7032f1b639ccba2df90",
+      "date": "2026-12-21T03:45:46.970Z",
+      "notes": [
+        "E2EE: never send plain chat text, lock chat media, key-share for new devices"
+      ]
+    },
+    {
+      "versionCode": 646,
+      "versionName": "1.4.546",
+      "commit": "a4be039f5234d217df5025c33c11df0be544a0db",
+      "date": "2026-12-21T03:12:17.462Z",
+      "notes": [
+        "Story gallery full screen, group message previews/unread, fast chat back, E2EE info popups, follow list People style, notification thumbnails, remove profile back icon"
+      ]
+    },
+    {
+      "versionCode": 645,
+      "versionName": "1.4.545",
+      "commit": "9b138d86105a5b1107db9d5834ee54cfe2d34176",
+      "date": "2026-12-21T02:38:12.746Z",
+      "notes": [
+        "Story: full screen again in editor/viewer; feed post video sound stops while story gallery/editor is open"
+      ]
+    },
+    {
+      "versionCode": 644,
+      "versionName": "1.4.544",
+      "commit": "765c22db4972d5cea04bcbe2f2016f2bc92130c8",
+      "date": "2026-12-21T00:45:50.655Z",
+      "notes": [
+        "Reels: landscape/square videos no longer zoomed (fit like Instagram); only the on-screen reel can make sound while scrolling"
+      ]
+    },
+    {
+      "versionCode": 643,
+      "versionName": "1.4.543",
+      "commit": "c5d1abd5d81f92415c18b9a5d207f6ae50fc093d",
+      "date": "2026-12-21T00:31:39.102Z",
+      "notes": [
+        "Audio page Instagram size + theme; upload count starts instantly; launch animation off main thread so app opens without hang"
+      ]
+    },
+    {
+      "versionCode": 642,
+      "versionName": "1.4.542",
+      "commit": "a2442787d2540aae6b7f0da5b38727fd8e21e334",
+      "date": "2026-12-20T04:37:08.667Z",
+      "notes": [
+        "Remove upload popups; Instagram-style Original audio page"
+      ]
+    }
+  ]
+}
