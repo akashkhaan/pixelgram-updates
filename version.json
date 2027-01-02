@@ -1,0 +1,387 @@
+{
+  "schema": 1,
+  "versionCode": 702,
+  "versionName": "1.4.602",
+  "commit": "62274c0df08dfbe78a2e0738048c319b3f4a2f36",
+  "date": "2027-01-02T10:59:09.392Z",
+  "apkUrl": "https://raw.githubusercontent.com/akashkhaan/pixelgram-updates/main/apk/ar-pixelgram-702.apk",
+  "apkSize": 43315703,
+  "sha256": "0ea39618f76e1b4a957cd736177cd4deda843d0e58c1383cc8974f656bdefcfb",
+  "notes": [
+    "Per-chat call ringtone, video save to gallery, day/night toggle, pixe…"
+  ],
+  "history": [],
+  "fullNotes": [
+    "Per-chat call ringtone, video save to gallery, day/night toggle, pixelgram.cv profile link, group photo in share preview"
+  ],
+  "fullHistory": [
+    {
+      "versionCode": 702,
+      "versionName": "1.4.602",
+      "commit": "62274c0df08dfbe78a2e0738048c319b3f4a2f36",
+      "date": "2027-01-02T10:59:09.392Z",
+      "notes": [
+        "Per-chat call ringtone, video save to gallery, day/night toggle, pixelgram.cv profile link, group photo in share preview"
+      ]
+    },
+    {
+      "versionCode": 701,
+      "versionName": "1.4.601",
+      "commit": "d1788704e991dc8799e8d3829f5ffe12fbbcfc1e",
+      "date": "2027-01-02T10:07:35.561Z",
+      "notes": [
+        "APK: typing indicator ab sach me chale (channel band-khulne ka bug); group call start message ki 'New message' popup band"
+      ]
+    },
+    {
+      "versionCode": 700,
+      "versionName": "1.4.600",
+      "commit": "97c4af01606c7b0a3a8ec1f5b277545902db189c",
+      "date": "2027-01-02T09:50:53.658Z",
+      "notes": [
+        "APK: group call popup screen par aaye (call message ka alag push band); chat aur group me typing indicator photo + awaaz ke saath"
+      ]
+    },
+    {
+      "versionCode": 699,
+      "versionName": "1.4.599",
+      "commit": "fc85308732a915a36a1dddbc0de5a59c242042cb",
+      "date": "2027-01-02T09:33:17.043Z",
+      "notes": [
+        "Website desktop: chat/group chat right side se bahar na jaye (call buttons, send button dikhen)"
+      ]
+    },
+    {
+      "versionCode": 698,
+      "versionName": "1.4.598",
+      "commit": "ab9cf2552670579de172e511a65f5bec84d574e5",
+      "date": "2027-01-02T09:27:26.728Z",
+      "notes": [
+        "Website desktop: Reels upar se neeche tak full, buttons upar; chat/group chat left-right aur neeche se na chhupe"
+      ]
+    },
+    {
+      "versionCode": 697,
+      "versionName": "1.4.597",
+      "commit": "b438ebf9aeef17bcac6772bcbac5cecbfe3ca6de",
+      "date": "2027-01-02T09:19:13.360Z",
+      "notes": [
+        "Website desktop: Reels poora dikhe, right side khali jagah nahi"
+      ]
+    },
+    {
+      "versionCode": 696,
+      "versionName": "1.4.596",
+      "commit": "6c2163401e1808b874d72092f58b2be90631318c",
+      "date": "2027-01-02T09:13:14.844Z",
+      "notes": [
+        "Website desktop: right side People list hataya"
+      ]
+    },
+    {
+      "versionCode": 695,
+      "versionName": "1.4.595",
+      "commit": "f109dfc16ebc8ded226f5f4c4ef7ad03defcb146",
+      "date": "2027-01-02T09:08:37.342Z",
+      "notes": [
+        "Page crash (unread-notifications realtime channel do jagah se subscribe ho raha tha)"
+      ]
+    },
+    {
+      "versionCode": 694,
+      "versionName": "1.4.594",
+      "commit": "8348828ddb5e8d1da5dcba4771421a8c0f327e57",
+      "date": "2027-01-02T09:02:29.592Z",
+      "notes": [
+        "Website: desktop par Facebook jaisa layout (top bar, left menu, right people list) — APK me koi badlav nahi"
+      ]
+    },
+    {
+      "versionCode": 693,
+      "versionName": "1.4.593",
+      "commit": "fe7d0c2af28126894fc65188c2c324f50c722b6d",
+      "date": "2027-01-02T08:44:38.450Z",
+      "notes": [
+        "Website: desktop par poori width me layout (APK me koi badlav nahi)"
+      ]
+    },
+    {
+      "versionCode": 692,
+      "versionName": "1.4.592",
+      "commit": "b786ab07e12c13c3617fd5793350abf1eac5394c",
+      "date": "2027-01-02T08:27:09.152Z",
+      "notes": [
+        "Revert \"Desktop site Facebook jaisa layout\" — pehle jaisa"
+      ]
+    },
+    {
+      "versionCode": 691,
+      "versionName": "1.4.591",
+      "commit": "22ef9e4da1ee5b37d9afcfd3574585c5b3d8b00b",
+      "date": "2027-01-02T08:22:41.354Z",
+      "notes": [
+        "Desktop site / laptop par Facebook jaisa layout: left menu, beech me app, bade screen par right shortcuts (phone aur APK par koi badlav nahi)"
+      ]
+    },
+    {
+      "versionCode": 690,
+      "versionName": "1.4.590",
+      "commit": "6c9755e3e43c3766b2e44c607f650d6da680b477",
+      "date": "2027-01-02T04:15:14.366Z",
+      "notes": [
+        "Update popup: purane APK me bhi Update button dikhe (version.json me unke liye chhoti list, poori list fullHistory me)"
+      ]
+    },
+    {
+      "versionCode": 689,
+      "versionName": "1.4.589",
+      "commit": "2459a26f2b7cb2109d229829710b7043057aa488",
+      "date": "2027-01-02T04:10:51.099Z",
+      "notes": [
+        "Update popup: kitne bhi updates ho, Update button hamesha dikhe (sirf 'Kya naya hai' list scroll hogi)"
+      ]
+    },
+    {
+      "versionCode": 688,
+      "versionName": "1.4.588",
+      "commit": "16a2470aa3b86ba67623662d5a49bbca31b1f87b",
+      "date": "2027-01-02T03:14:34.817Z",
+      "notes": [
+        "Face ID: scan 1-2 frame me turant match (blink step hataya), lighting ke saath seekhta hai; login par Facebook jaisa saved-account popup",
+        "Add Face ID: face scan at signup, face check on every login, and face instead of OTP for reset, add email/number, unlock and password change",
+        "Reel camera: mic sirf record ke time on, taaki gaana Media volume par tez baje",
+        "Awaaz fix: call ke baad phone call-audio mode me atka rehta tha (gaana Speaker volume se daba hua) — ab call na ho to hamesha normal media awaaz, volume button media control kare",
+        "Music: 200% Web Audio boost hataya (awaz dab/phat rahi thi) — gaane ab seedha clean player par, 320kbps link rakha",
+        "Music: singer search seedha JioSaavn se (public API band thi), saare gaane 50-50 karke latest upar; 200% tej awaz + 320kbps ab post, reel, story ke gaane me bhi",
+        "Music: 320kbps awaz + 200% tej volume, singer ke saare gaane latest upar aur scroll par aur gaane",
+        "Music: 30 second wale preview gaane poori tarah hataye, sirf full gaane; saare full-song source ek saath try",
+        "Music: full gaane milne par 30 second wale preview list me na dikhe"
+      ]
+    },
+    {
+      "versionCode": 687,
+      "versionName": "1.4.587",
+      "commit": "ffbe1dbc93671de5ffb204dd36493c345bf2ecfe",
+      "date": "2027-01-02T03:11:36.574Z",
+      "notes": [
+        "Face ID: scan 1-2 frame me turant match (blink step hataya), lighting ke saath seekhta hai; login par Facebook jaisa saved-account popup"
+      ]
+    },
+    {
+      "versionCode": 686,
+      "versionName": "1.4.586",
+      "commit": "774abe5fe1f456d4bb374818e0bfbbfb2738c384",
+      "date": "2027-01-02T02:52:17.617Z",
+      "notes": [
+        "Add Face ID: face scan at signup, face check on every login, and face instead of OTP for reset, add email/number, unlock and password change"
+      ]
+    },
+    {
+      "versionCode": 685,
+      "versionName": "1.4.585",
+      "commit": "846638ae448a355689a43a6aa5c2dd3ee3876786",
+      "date": "2027-01-01T15:19:28.364Z",
+      "notes": [
+        "Reel camera: mic sirf record ke time on, taaki gaana Media volume par tez baje"
+      ]
+    },
+    {
+      "versionCode": 684,
+      "versionName": "1.4.584",
+      "commit": "d5f5dad126fdd4b836e16f3f979352ef61c70b8a",
+      "date": "2027-01-01T14:46:48.319Z",
+      "notes": [
+        "Awaaz fix: call ke baad phone call-audio mode me atka rehta tha (gaana Speaker volume se daba hua) — ab call na ho to hamesha normal media awaaz, volume button media control kare"
+      ]
+    },
+    {
+      "versionCode": 683,
+      "versionName": "1.4.583",
+      "commit": "f9d6b5d5c2e1a4b7ffa1198ff651d968723b7694",
+      "date": "2027-01-01T14:14:53.295Z",
+      "notes": [
+        "Music: 200% Web Audio boost hataya (awaz dab/phat rahi thi) — gaane ab seedha clean player par, 320kbps link rakha"
+      ]
+    },
+    {
+      "versionCode": 682,
+      "versionName": "1.4.582",
+      "commit": "bdf865f02cec3d6ab7819a64f6750a4e7b9a76e3",
+      "date": "2027-01-01T13:43:37.881Z",
+      "notes": [
+        "Music: singer search seedha JioSaavn se (public API band thi), saare gaane 50-50 karke latest upar; 200% tej awaz + 320kbps ab post, reel, story ke gaane me bhi"
+      ]
+    },
+    {
+      "versionCode": 681,
+      "versionName": "1.4.581",
+      "commit": "89d494cb42e6304b2f9233001a9e3cf254845545",
+      "date": "2026-12-25T09:05:46.655Z",
+      "notes": [
+        "Music: 320kbps awaz + 200% tej volume, singer ke saare gaane latest upar aur scroll par aur gaane"
+      ]
+    },
+    {
+      "versionCode": 680,
+      "versionName": "1.4.580",
+      "commit": "9dece21b4a2f82c35885779fa87203f1aa4b2243",
+      "date": "2026-12-25T08:52:08.623Z",
+      "notes": [
+        "Music: 30 second wale preview gaane poori tarah hataye, sirf full gaane; saare full-song source ek saath try"
+      ]
+    },
+    {
+      "versionCode": 679,
+      "versionName": "1.4.579",
+      "commit": "9388cd461458063af441e60b129790f4c2dc0b52",
+      "date": "2026-12-25T08:48:12.464Z",
+      "notes": [
+        "Music: full gaane milne par 30 second wale preview list me na dikhe"
+      ]
+    },
+    {
+      "versionCode": 678,
+      "versionName": "1.4.578",
+      "commit": "5c1f16cf0e4a363bd546119e36980982d40223ec",
+      "date": "2026-12-25T08:44:43.021Z",
+      "notes": [
+        "Revert accidental bun.lock change"
+      ]
+    },
+    {
+      "versionCode": 677,
+      "versionName": "1.4.577",
+      "commit": "f4ba8e3505e5f3ee30a6e3fe4fd7b3a71c311113",
+      "date": "2026-12-25T08:41:44.880Z",
+      "notes": [
+        "Music: gaane load hone tak spinner + retry + cache, har source pe timeout, Render API default; error par dusra gaana auto-play band"
+      ]
+    },
+    {
+      "versionCode": 676,
+      "versionName": "1.4.576",
+      "commit": "c3c713f35cd38b5e2e33761caa38a110391f03fd",
+      "date": "2026-12-25T08:33:17.173Z",
+      "notes": [
+        "Update download: atke to 10s me GitHub release se download (0% pe 40s ruke nahi)"
+      ]
+    },
+    {
+      "versionCode": 675,
+      "versionName": "1.4.575",
+      "commit": "af827e2f6e095f253505b44de9edc18897b4876e",
+      "date": "2026-12-25T08:25:41.944Z",
+      "notes": [
+        "Replace old app icon with new Pixelgram icon (launcher, splash, web, notifications)"
+      ]
+    },
+    {
+      "versionCode": 674,
+      "versionName": "1.4.574",
+      "commit": "065c0674ae42df41637a808e2f95be0759188592",
+      "date": "2026-12-25T08:06:31.666Z",
+      "notes": [
+        "Add privacy policy page"
+      ]
+    },
+    {
+      "versionCode": 673,
+      "versionName": "1.4.573",
+      "commit": "3f2213d7bd7179a25231c3f25df9a272e6517e69",
+      "date": "2026-12-25T04:37:22.323Z",
+      "notes": [
+        "Daman-style lobby + shared Win Go/K3/5D/MotoRace periods, live Aviator, Chicken Road, Dice, Limbo, Plinko, Dragon Tiger, Andar Bahar, Money Coming, Vortex (coins only)"
+      ]
+    },
+    {
+      "versionCode": 672,
+      "versionName": "1.4.572",
+      "commit": "391ef263c028d016c92fc0f2a1152ad1e4426bd2",
+      "date": "2026-12-24T17:46:09.752Z",
+      "notes": [
+        "Coin-only games hub with 5000-coin Blue Tick requests and separate admin review"
+      ]
+    },
+    {
+      "versionCode": 671,
+      "versionName": "1.4.571",
+      "commit": "ff0c3e3c46c0ad9411b814fe224e46145144bb5a",
+      "date": "2026-12-24T16:15:55.943Z",
+      "notes": [
+        "Inbox opens in correct order at once, DM and group chats open directly at latest message"
+      ]
+    },
+    {
+      "versionCode": 670,
+      "versionName": "1.4.570",
+      "commit": "e585c44cbed55aa1cf924c81c70e9a66999cd24d",
+      "date": "2026-12-24T15:53:14.369Z",
+      "notes": [
+        "Call Answer opens straight to call screen, dismissible Pixelgram active notification, inbox order and chat open at latest message"
+      ]
+    },
+    {
+      "versionCode": 669,
+      "versionName": "1.4.569",
+      "commit": "4daaa55ff8ec2a343be069fd05c6a3dca610946e",
+      "date": "2026-12-24T00:43:37.632Z",
+      "notes": [
+        "Calls: fix answer from notification (shared realtime channel), show call screen instantly with name/photo, skip launch logo on call open"
+      ]
+    },
+    {
+      "versionCode": 668,
+      "versionName": "1.4.568",
+      "commit": "33614253e1b53bcebfd54194b255ea7b29b757e2",
+      "date": "2026-12-23T01:07:57.460Z",
+      "notes": [
+        "Launch logo animation sirf app ke pehle launch par, beech ke reload par nahi"
+      ]
+    },
+    {
+      "versionCode": 667,
+      "versionName": "1.4.567",
+      "commit": "13076c017931db5052b10c484d497ac16eab26da",
+      "date": "2026-12-23T00:58:31.165Z",
+      "notes": [
+        "Android: add \"Pixelgram active\" keep-alive service so pushes arrive after app is removed from recents"
+      ]
+    },
+    {
+      "versionCode": 666,
+      "versionName": "1.4.566",
+      "commit": "40d0de862c3da3c72388ad5b4b33262a3d2b4fa7",
+      "date": "2026-12-23T00:42:49.289Z",
+      "notes": [
+        "App band hone par bhi notification ke liye battery/auto-start setup popup"
+      ]
+    },
+    {
+      "versionCode": 665,
+      "versionName": "1.4.565",
+      "commit": "ff2d7bdc6ca642b31e5b3ffc1c99f2528c2b6d0d",
+      "date": "2026-12-23T00:31:03.418Z",
+      "notes": [
+        "App wapas khulne par FCM token dobara save karo"
+      ]
+    },
+    {
+      "versionCode": 664,
+      "versionName": "1.4.564",
+      "commit": "625ae0938ef0e3ba05af13da04d1d747ad97e3f4",
+      "date": "2026-12-23T00:24:17.140Z",
+      "notes": [
+        "Calls Accept/Join ke baad \"Connecting…\" par na atke (answer/offer/join dobara bhejo jab tak connect na ho)"
+      ]
+    },
+    {
+      "versionCode": 663,
+      "versionName": "1.4.563",
+      "commit": "f368dbc0ebc8f4013f2a3cdae4118776a3373b10",
+      "date": "2026-12-22T14:04:18.942Z",
+      "notes": [
+        "Skip launch logo on account switch; add video like/comment notifications"
+      ]
+    }
+  ]
+}
